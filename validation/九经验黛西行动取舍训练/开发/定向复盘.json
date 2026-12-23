@@ -1,0 +1,330 @@
+[
+ {
+  "seed": 1471965521,
+  "step": 58,
+  "choice": "回走廊",
+  "end": "败",
+  "file": "同档/v17-1471965521-58-test6.zip",
+  "same": true
+ },
+ {
+  "seed": 1471965521,
+  "step": 58,
+  "choice": "医学生",
+  "end": "胜",
+  "file": "同档/v17-1471965521-58-test4.zip",
+  "same": false
+ },
+ {
+  "seed": 732055306,
+  "step": 17,
+  "choice": "智慧古书",
+  "end": "败",
+  "file": "同档/v17-732055306-17-test2.zip",
+  "same": false
+ },
+ {
+  "seed": 732055306,
+  "step": 17,
+  "choice": "去阁楼",
+  "end": "撤",
+  "file": "同档/v17-732055306-17-test4.zip",
+  "same": true
+ },
+ {
+  "seed": 732055306,
+  "step": 17,
+  "choice": "去地窖",
+  "end": "胜",
+  "file": "同档/v17-732055306-17-test5.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 38,
+  "choice": "华服",
+  "end": "败",
+  "file": "同档/v17-1934266735-38-test4.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 38,
+  "choice": "医学教科书",
+  "end": "败",
+  "file": "同档/v17-1934266735-38-test2.zip",
+  "same": true
+ },
+ {
+  "seed": 1934266735,
+  "step": 38,
+  "choice": "调查地窖",
+  "end": "撤",
+  "file": "同档/v17-1934266735-38-test6.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 38,
+  "choice": "回走廊",
+  "end": "败",
+  "file": "同档/v17-1934266735-38-test7.zip",
+  "same": false
+ },
+ {
+  "seed": 1695855995,
+  "step": 19,
+  "choice": "智慧古书",
+  "end": "败",
+  "file": "同档/v17-1695855995-19-test4.zip",
+  "same": true
+ },
+ {
+  "seed": 1695855995,
+  "step": 19,
+  "choice": "去阁楼",
+  "end": "败",
+  "file": "同档/v17-1695855995-19-test7.zip",
+  "same": false
+ },
+ {
+  "seed": 1695855995,
+  "step": 19,
+  "choice": "去地窖",
+  "end": "撤",
+  "file": "同档/v17-1695855995-19-test6.zip",
+  "same": false
+ },
+ {
+  "seed": 1556726095,
+  "step": 31,
+  "choice": "智慧古书",
+  "end": "败",
+  "file": "同档/v17-1556726095-31-test2.zip",
+  "same": false
+ },
+ {
+  "seed": 1556726095,
+  "step": 31,
+  "choice": "去阁楼",
+  "end": "撤",
+  "file": "同档/v17-1556726095-31-test7.zip",
+  "same": false
+ },
+ {
+  "seed": 1556726095,
+  "step": 31,
+  "choice": "去地窖",
+  "end": "败",
+  "file": "同档/v17-1556726095-31-test5.zip",
+  "same": true
+ },
+ {
+  "seed": 1103939207,
+  "step": 61,
+  "choice": "回走廊",
+  "end": "败",
+  "file": "同档/v17-1103939207-61-test6.zip",
+  "same": false
+ },
+ {
+  "seed": 1103939207,
+  "step": 61,
+  "choice": "医学教科书",
+  "end": "撤",
+  "file": "同档/v17-1103939207-61-test4.zip",
+  "same": true
+ },
+ {
+  "seed": 1103939207,
+  "step": 61,
+  "choice": "医学生",
+  "end": "撤",
+  "file": "同档/v17-1103939207-61-test3.zip",
+  "same": false
+ },
+ {
+  "seed": 1153220767,
+  "step": 172,
+  "choice": "医学教科书",
+  "end": "败",
+  "file": "同档/v17-1153220767-172-test2.zip",
+  "same": true
+ },
+ {
+  "seed": 1153220767,
+  "step": 172,
+  "choice": "医学生",
+  "end": "败",
+  "file": "同档/v17-1153220767-172-test3.zip",
+  "same": false
+ },
+ {
+  "seed": 1153220767,
+  "step": 172,
+  "choice": "调查地窖",
+  "end": "败",
+  "file": "同档/v17-1153220767-172-test6.zip",
+  "same": false
+ },
+ {
+  "seed": 1153220767,
+  "step": 172,
+  "choice": "回走廊",
+  "end": "败",
+  "file": "同档/v17-1153220767-172-test7.zip",
+  "same": false
+ },
+ {
+  "seed": 135669227,
+  "step": 77,
+  "choice": "回走廊",
+  "end": "撤",
+  "file": "同档/v17-135669227-77-test7.zip",
+  "same": false
+ },
+ {
+  "seed": 135669227,
+  "step": 77,
+  "choice": "医学生",
+  "end": "败",
+  "file": "同档/v17-135669227-77-test3.zip",
+  "same": false
+ },
+ {
+  "seed": 338281287,
+  "step": 81,
+  "choice": "回走廊",
+  "end": "撤",
+  "file": "同档/v17-338281287-81-test4.zip",
+  "same": true
+ },
+ {
+  "seed": 338281287,
+  "step": 81,
+  "choice": "医学教科书",
+  "end": "败",
+  "file": "同档/v17-338281287-81-test2.zip",
+  "same": false
+ },
+ {
+  "seed": 1229668680,
+  "step": 68,
+  "choice": "回走廊",
+  "end": "撤",
+  "file": "同档/v17-1229668680-68-test7.zip",
+  "same": true
+ },
+ {
+  "seed": 1229668680,
+  "step": 68,
+  "choice": "医学教科书",
+  "end": "败",
+  "file": "同档/v17-1229668680-68-test4.zip",
+  "same": false
+ },
+ {
+  "seed": 135669227,
+  "step": 77,
+  "choice": "深渊典籍",
+  "end": "败",
+  "file": "同档/v17-135669227-77-equip.zip",
+  "same": true
+ },
+ {
+  "seed": 1471965521,
+  "step": 63,
+  "choice": "去客厅",
+  "end": "败",
+  "file": "同档/v17-1471965521-63-later9.zip",
+  "same": false
+ },
+ {
+  "seed": 1471965521,
+  "step": 63,
+  "choice": "普通攻击",
+  "end": "败",
+  "file": "同档/v17-1471965521-63-later10.zip",
+  "same": false
+ },
+ {
+  "seed": 1471965521,
+  "step": 63,
+  "choice": "躲避祭司",
+  "end": "败",
+  "file": "同档/v17-1471965521-63-later11.zip",
+  "same": false
+ },
+ {
+  "seed": 1471965521,
+  "step": 63,
+  "choice": "深渊典籍攻击",
+  "end": "败",
+  "file": "同档/v17-1471965521-63-later12.zip",
+  "same": true
+ },
+ {
+  "seed": 1471965521,
+  "step": 63,
+  "choice": "皱缩术攻击",
+  "end": "败",
+  "file": "同档/v17-1471965521-63-later13.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 48,
+  "choice": "手牌 01036",
+  "end": "败",
+  "file": "同档/v17-1934266735-48-later2.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 48,
+  "choice": "调查地窖",
+  "end": "撤",
+  "file": "同档/v17-1934266735-48-later4.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 48,
+  "choice": "回走廊",
+  "end": "撤",
+  "file": "同档/v17-1934266735-48-later5.zip",
+  "same": false
+ },
+ {
+  "seed": 1934266735,
+  "step": 48,
+  "choice": "尝试治疗",
+  "end": "败",
+  "file": "同档/v17-1934266735-48-later6.zip",
+  "same": true
+ },
+ {
+  "seed": 732055306,
+  "step": 30,
+  "choice": "死灵之书",
+  "end": "撤",
+  "file": "同档/v17-732055306-30-later2.zip",
+  "same": true
+ },
+ {
+  "seed": 732055306,
+  "step": 30,
+  "choice": "智慧古书",
+  "end": "败",
+  "file": "同档/v17-732055306-30-later3.zip",
+  "same": false
+ },
+ {
+  "seed": 732055306,
+  "step": 30,
+  "choice": "回走廊",
+  "end": "撤",
+  "file": "同档/v17-732055306-30-later6.zip",
+  "same": false
+ }
+]

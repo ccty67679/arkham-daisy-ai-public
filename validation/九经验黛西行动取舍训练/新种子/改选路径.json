@@ -1,0 +1,2553 @@
+[
+ {
+  "seed": 1252146933,
+  "step": 28,
+  "gate": "tempo",
+  "old": "胜",
+  "new": "胜",
+  "kind": "attic",
+  "sides": {
+   "v17": {
+    "initial": {
+     "seq": 28,
+     "action": "移动 · 地窖",
+     "menu": "PlayerWindowChooseOne",
+     "round": 2,
+     "health": 4,
+     "sanity": 9,
+     "cash": 1,
+     "clues": 0,
+     "region": "01112",
+     "ordinary": 3,
+     "free": true,
+     "publicAssets": [
+      [
+       "07159",
+       {},
+       false
+      ],
+      [
+       "60233",
+       {
+        "Secret": 6
+       },
+       false
+      ]
+     ]
+    },
+    "first": {
+     "2": [
+      4,
+      80
+     ],
+     "3": [
+      5,
+      102
+     ]
+    },
+    "highest": 3,
+    "turns": [
+     {
+      "seq": 28,
+      "action": "移动 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 4,
+      "sanity": 9,
+      "cash": 1,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 31,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 3,
+      "sanity": 9,
+      "cash": 1,
+      "clues": 0,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 33,
+      "action": "投入 · 洞察力",
+      "menu": "ChooseOne",
+      "round": 2,
+      "health": 3,
+      "sanity": 9,
+      "cash": 1,
+      "clues": 0,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 37,
+      "action": "获取1资源",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 3,
+      "sanity": 9,
+      "cash": 1,
+      "clues": 0,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 38,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 3,
+      "sanity": 9,
+      "cash": 2,
+      "clues": 0,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 45,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 0,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 50,
+      "action": "打出 · 华服",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 1,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 51,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 3,
+      "sanity": 9,
+      "cash": 2,
+      "clues": 1,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ],
+       [
+        "02272",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 56,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 3,
+      "sanity": 9,
+      "cash": 2,
+      "clues": 1,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ],
+       [
+        "02272",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 75,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 1,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ],
+       [
+        "02272",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 80,
+      "action": "移动 · 走廊",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ],
+       [
+        "02272",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 81,
+      "action": "移动 · 阁楼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 2,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ],
+       [
+        "02272",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 84,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 9,
+      "cash": 3,
+      "clues": 2,
+      "region": "01113",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 97,
+      "action": "调查 · 阁楼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 2,
+      "region": "01113",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 102,
+      "action": "移动 · 走廊",
+      "menu": "PlayerWindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 3,
+      "region": "01113",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 103,
+      "action": "抽牌",
+      "menu": "PlayerWindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 3,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 104,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 3,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 113,
+      "action": "快速能力 · 死灵之书：花费4秘密：对一名与你交战的敌人造…",
+      "menu": "PlayerWindowChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 5,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 115,
+      "action": "打出 · 心胜于物",
+      "menu": "PlayerWindowChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 5,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 116,
+      "action": "攻击 · 食尸鬼祭司",
+      "menu": "PlayerWindowChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 119,
+      "action": "投入 · 允诺力量",
+      "menu": "ChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 123,
+      "action": "攻击 · 食尸鬼祭司",
+      "menu": "PlayerWindowChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 126,
+      "action": "投入 · 否决存在",
+      "menu": "ChooseOne",
+      "round": 6,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     }
+    ]
+   },
+   "v18": {
+    "initial": {
+     "seq": 28,
+     "action": "移动 · 阁楼",
+     "menu": "PlayerWindowChooseOne",
+     "round": 2,
+     "health": 4,
+     "sanity": 9,
+     "cash": 1,
+     "clues": 0,
+     "region": "01112",
+     "ordinary": 3,
+     "free": true,
+     "publicAssets": [
+      [
+       "07159",
+       {},
+       false
+      ],
+      [
+       "60233",
+       {
+        "Secret": 6
+       },
+       false
+      ]
+     ]
+    },
+    "first": {
+     "2": [
+      2,
+      41
+     ],
+     "3": [
+      4,
+      77
+     ]
+    },
+    "highest": 3,
+    "turns": [
+     {
+      "seq": 28,
+      "action": "移动 · 阁楼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 4,
+      "sanity": 9,
+      "cash": 1,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 31,
+      "action": "调查 · 阁楼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 4,
+      "sanity": 8,
+      "cash": 1,
+      "clues": 0,
+      "region": "01113",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 36,
+      "action": "调查 · 阁楼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 4,
+      "sanity": 8,
+      "cash": 1,
+      "clues": 1,
+      "region": "01113",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 41,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 2,
+      "health": 4,
+      "sanity": 8,
+      "cash": 1,
+      "clues": 2,
+      "region": "01113",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 48,
+      "action": "移动 · 走廊",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 4,
+      "sanity": 8,
+      "cash": 2,
+      "clues": 2,
+      "region": "01113",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 49,
+      "action": "移动 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 4,
+      "sanity": 8,
+      "cash": 2,
+      "clues": 2,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 52,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 3,
+      "health": 3,
+      "sanity": 8,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 65,
+      "action": "投入 · 幽灵利刃",
+      "menu": "ChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 8,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 71,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 8,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 73,
+      "action": "投入 · 允诺力量",
+      "menu": "ChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 8,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 77,
+      "action": "移动 · 走廊",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 8,
+      "cash": 3,
+      "clues": 3,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 78,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 4,
+      "health": 3,
+      "sanity": 8,
+      "cash": 3,
+      "clues": 3,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 6
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 93,
+      "action": "投入 · 否决存在",
+      "menu": "ChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 8,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 100,
+      "action": "攻击 · 深渊典籍",
+      "menu": "PlayerWindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {},
+        false
+       ],
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 104,
+      "action": "打出 · 心胜于物",
+      "menu": "WindowChooseOne",
+      "round": 5,
+      "health": 3,
+      "sanity": 7,
+      "cash": 4,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "07159",
+        {
+         "Doom": 1
+        },
+        true
+       ],
+       [
+        "60233",
+        {
+         "Secret": 2
+        },
+        false
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "seed": 647227008,
+  "step": 150,
+  "gate": "progress",
+  "old": "败",
+  "new": "败",
+  "kind": "investigate",
+  "sides": {
+   "v17": {
+    "initial": {
+     "seq": 150,
+     "action": "发动能力 · 医学教科书",
+     "menu": "PlayerWindowChooseOne",
+     "round": 11,
+     "health": 1,
+     "sanity": 4,
+     "cash": 3,
+     "clues": 2,
+     "region": "01114",
+     "ordinary": 3,
+     "free": true,
+     "publicAssets": [
+      [
+       "01035",
+       {},
+       false
+      ],
+      [
+       "01060",
+       {
+        "Charge": 4
+       },
+       false
+      ],
+      [
+       "01031",
+       {},
+       false
+      ]
+     ]
+    },
+    "first": {
+     "2": [
+      11,
+      150
+     ],
+     "3": [
+      12,
+      188
+     ]
+    },
+    "highest": 3,
+    "turns": [
+     {
+      "seq": 150,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 1,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 154,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 2,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 158,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 3,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 163,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 2,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 1,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 168,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 1,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 174,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 1,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 180,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 2,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 182,
+      "action": "投入 · 洞察力",
+      "menu": "ChooseOne",
+      "round": 12,
+      "health": 2,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 188,
+      "action": "移动 · 走廊",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 2,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 3,
+      "region": "01114",
+      "ordinary": 2,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 189,
+      "action": "打出 · 医学生",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 2,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 3,
+      "region": "01112",
+      "ordinary": 1,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 194,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 3,
+      "region": "01112",
+      "ordinary": 0,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 200,
+      "action": "打出 · 心胜于物",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 3,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 201,
+      "action": "攻击 · 食尸鬼祭司",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 203,
+      "action": "投入 · 允诺力量 · 黛西·沃克 · 手牌 #1",
+      "menu": "ChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 206,
+      "action": "攻击 · 食尸鬼祭司",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 208,
+      "action": "投入 · 允诺力量",
+      "menu": "ChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 211,
+      "action": "攻击 · 食尸鬼祭司",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 213,
+      "action": "投入 · 否决存在 · 黛西·沃克 · 手牌 #1",
+      "menu": "ChooseOne",
+      "round": 13,
+      "health": 3,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 221,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 2,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 223,
+      "action": "打出 · 否决存在",
+      "menu": "WindowChooseOne",
+      "round": 13,
+      "health": 2,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 224,
+      "action": "取消2点伤害",
+      "menu": "ChooseOne",
+      "round": 13,
+      "health": 2,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 0,
+      "region": "01112",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     }
+    ]
+   },
+   "v18": {
+    "initial": {
+     "seq": 150,
+     "action": "调查 · 地窖",
+     "menu": "PlayerWindowChooseOne",
+     "round": 11,
+     "health": 1,
+     "sanity": 4,
+     "cash": 3,
+     "clues": 2,
+     "region": "01114",
+     "ordinary": 3,
+     "free": true,
+     "publicAssets": [
+      [
+       "01035",
+       {},
+       false
+      ],
+      [
+       "01060",
+       {
+        "Charge": 4
+       },
+       false
+      ],
+      [
+       "01031",
+       {},
+       false
+      ]
+     ]
+    },
+    "first": {
+     "2": [
+      11,
+      150
+     ]
+    },
+    "highest": 2,
+    "turns": [
+     {
+      "seq": 150,
+      "action": "调查 · 地窖",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 1,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 153,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 1,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 157,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 2,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 161,
+      "action": "发动能力 · 医学教科书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 3,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 1,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 165,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 11,
+      "health": 4,
+      "sanity": 4,
+      "cash": 3,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": false,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 171,
+      "action": "打出 · 深渊典籍",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 4,
+      "sanity": 4,
+      "cash": 4,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01035",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 173,
+      "action": "打出 · 医学生",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 4,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 178,
+      "action": "获取1资源",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 5,
+      "sanity": 5,
+      "cash": 0,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 179,
+      "action": "发动能力 · 智慧古书",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 182,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 12,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": false,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        true
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 185,
+      "action": "打出 · 心胜于物",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 5,
+      "sanity": 5,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 186,
+      "action": "攻击 · 皱缩术",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 4
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 190,
+      "action": "攻击 · 皱缩术",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "08083",
+        {},
+        false
+       ],
+       [
+        "01060",
+        {
+         "Charge": 3
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 195,
+      "action": "攻击 · 皱缩术",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {
+         "Charge": 2
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 199,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 13,
+      "health": 5,
+      "sanity": 5,
+      "cash": 1,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {
+         "Charge": 1
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 206,
+      "action": "攻击 · 皱缩术",
+      "menu": "PlayerWindowChooseOne",
+      "round": 14,
+      "health": 3,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 3,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {
+         "Charge": 1
+        },
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 208,
+      "action": "投入 · 允诺力量",
+      "menu": "ChooseOne",
+      "round": 14,
+      "health": 3,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {},
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 211,
+      "action": "躲避 · 冰封食尸鬼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 14,
+      "health": 3,
+      "sanity": 4,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 2,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {},
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 216,
+      "action": "躲避 · 冰封食尸鬼",
+      "menu": "PlayerWindowChooseOne",
+      "round": 14,
+      "health": 3,
+      "sanity": 3,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 1,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {},
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     },
+     {
+      "seq": 219,
+      "action": "结束回合",
+      "menu": "PlayerWindowChooseOne",
+      "round": 14,
+      "health": 3,
+      "sanity": 3,
+      "cash": 2,
+      "clues": 2,
+      "region": "01114",
+      "ordinary": 0,
+      "free": true,
+      "publicAssets": [
+       [
+        "01060",
+        {},
+        false
+       ],
+       [
+        "01031",
+        {},
+        false
+       ],
+       [
+        "07159",
+        {},
+        false
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

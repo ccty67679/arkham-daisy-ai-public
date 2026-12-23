@@ -1,0 +1,106 @@
+[
+ {
+  "seed": 1970065433,
+  "seq": 131,
+  "transition": "败败",
+  "location": "01113",
+  "search": "同档/p2-1970065433-131-search.zip",
+  "student": "同档/p2-1970065433-131-student.zip"
+ },
+ {
+  "seed": 1797158638,
+  "seq": 62,
+  "transition": "撤撤",
+  "location": "01113",
+  "search": "同档/p2-1797158638-62-search.zip",
+  "student": "同档/p2-1797158638-62-student.zip"
+ },
+ {
+  "seed": 1878259688,
+  "seq": 85,
+  "transition": "撤撤",
+  "location": "01113",
+  "search": "同档/p2-1878259688-85-search.zip",
+  "student": "同档/p2-1878259688-85-student.zip"
+ },
+ {
+  "seed": 153333303,
+  "seq": 88,
+  "transition": "撤败",
+  "location": "01113",
+  "search": "同档/p2-153333303-88-search.zip",
+  "student": "同档/p2-153333303-88-student.zip"
+ },
+ {
+  "seed": 410473164,
+  "seq": 158,
+  "transition": "败败",
+  "location": "01113",
+  "search": "同档/p2-410473164-158-search.zip",
+  "student": "同档/p2-410473164-158-student.zip"
+ },
+ {
+  "seed": 1232843664,
+  "seq": 50,
+  "transition": "胜败",
+  "location": "01114",
+  "search": "同档/p2-1232843664-50-search.zip",
+  "student": "同档/p2-1232843664-50-student.zip"
+ },
+ {
+  "seed": 574360916,
+  "seq": 54,
+  "transition": "败撤",
+  "location": "01114",
+  "search": "同档/p2-574360916-54-search.zip",
+  "student": "同档/p2-574360916-54-student.zip"
+ },
+ {
+  "seed": 1331881627,
+  "seq": 71,
+  "transition": "胜胜",
+  "location": "01114",
+  "search": "同档/p2-1331881627-71-search.zip",
+  "student": "同档/p2-1331881627-71-student.zip"
+ },
+ {
+  "seed": 1381757951,
+  "seq": 65,
+  "transition": "败败",
+  "location": "01114",
+  "search": "同档/p2-1381757951-65-search.zip",
+  "student": "同档/p2-1381757951-65-student.zip"
+ },
+ {
+  "seed": 1112022937,
+  "seq": 62,
+  "transition": "败撤",
+  "location": "01114",
+  "search": "同档/p2-1112022937-62-search.zip",
+  "student": "同档/p2-1112022937-62-student.zip"
+ },
+ {
+  "seed": 741067933,
+  "seq": 84,
+  "transition": "败败",
+  "location": "01114",
+  "search": "同档/p2-741067933-84-search.zip",
+  "student": "同档/p2-741067933-84-student.zip"
+ },
+ {
+  "seed": 430734684,
+  "seq": 46,
+  "transition": "败败",
+  "location": "01114",
+  "search": "同档/p2-430734684-46-search.zip",
+  "student": "同档/p2-430734684-46-student.zip"
+ },
+ {
+  "seed": 267101301,
+  "seq": 41,
+  "transition": "胜撤",
+  "location": "01114",
+  "search": "同档/p2-267101301-41-search.zip",
+  "student": "同档/p2-267101301-41-student.zip"
+ }
+]

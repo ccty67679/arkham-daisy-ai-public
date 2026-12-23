@@ -1,0 +1,115 @@
+{
+ "value": [
+  {
+   "seed": 1252146933,
+   "seq": 28,
+   "original": "移动 · 地窖",
+   "new": "移动 · 阁楼",
+   "origEnd": "胜",
+   "newEnd": "胜",
+   "branches": [
+    {
+     "ending": "胜",
+     "identical": true,
+     "file": "同档/v17-1252146933-28-base.zip",
+     "nextState": true
+    },
+    {
+     "ending": "胜",
+     "identical": true,
+     "file": "同档/v17-1252146933-28-submitted.zip",
+     "nextState": true
+    }
+   ]
+  },
+  {
+   "seed": 647227008,
+   "seq": 150,
+   "original": "发动能力 · 医学教科书",
+   "new": "调查 · 地窖",
+   "origEnd": "败",
+   "newEnd": "败",
+   "branches": [
+    {
+     "ending": "败",
+     "identical": true,
+     "file": "同档/v17-647227008-150-base.zip",
+     "nextState": true
+    },
+    {
+     "ending": "败",
+     "identical": true,
+     "file": "同档/v17-647227008-150-submitted.zip",
+     "nextState": true
+    }
+   ]
+  }
+ ],
+ "technical": [],
+ "changedTrajectories": {
+  "v16 → v18": 2,
+  "v17 → v18": 2
+ },
+ "paired": {
+  "v16 → v17": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  },
+  "v16 → v18": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  },
+  "v17 → v18": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  }
+ }
+}

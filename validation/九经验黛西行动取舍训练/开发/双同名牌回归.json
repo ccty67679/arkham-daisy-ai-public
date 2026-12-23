@@ -1,0 +1,106 @@
+{
+ "priorMenus": 92,
+ "comparedStarts": 84,
+ "mismatches": [
+  {
+   "seed": 1589082474,
+   "step": 21,
+   "original": {
+    "diff": {
+     "initiative": [
+      1,
+      2
+     ]
+    },
+    "icons": 1,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "corrected": {
+    "diff": {},
+    "icons": 2,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "before": "同档/p1-1589082474-4-old.zip",
+   "after": "同档/p2-1589082474-4-old.zip"
+  },
+  {
+   "seed": 1621969948,
+   "step": 20,
+   "original": {
+    "diff": {
+     "initiative": [
+      1,
+      2
+     ]
+    },
+    "icons": 1,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "corrected": {
+    "diff": {},
+    "icons": 2,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "before": "同档/p1-1621969948-4-old.zip",
+   "after": "同档/p2-1621969948-4-old.zip"
+  },
+  {
+   "seed": 277688602,
+   "step": 23,
+   "original": {
+    "diff": {
+     "initiative": [
+      1,
+      2
+     ]
+    },
+    "icons": 1,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "corrected": {
+    "diff": {},
+    "icons": 2,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 3
+   },
+   "before": "同档/p1-277688602-4-old.zip",
+   "after": "同档/p2-277688602-4-old.zip"
+  },
+  {
+   "seed": 827576158,
+   "step": 19,
+   "original": {
+    "diff": {
+     "initiative": [
+      1,
+      2
+     ]
+    },
+    "icons": 1,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 2
+   },
+   "corrected": {
+    "diff": {},
+    "icons": 2,
+    "copies": 2,
+    "action": "移动 · 地窖",
+    "ordinary": 2
+   },
+   "before": "同档/p1-827576158-4-old.zip",
+   "after": "同档/p2-827576158-4-old.zip"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "seed": 653828294,
+  "seq": 59,
+  "round": 5,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "抽牌",
+  "base": 1,
+  "search": 5,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-59-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-59-mistsearch.zip",
+    "end": "败",
+    "hp": 0,
+    "sanity": 0,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 68,
+  "round": 6,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "抽牌",
+  "base": 1,
+  "search": 4,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-68-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-68-mistsearch.zip",
+    "end": "败",
+    "hp": 0,
+    "sanity": 3,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 86,
+  "round": 7,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "移动 · 走廊",
+  "base": 5,
+  "search": 4,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-86-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-86-mistsearch.zip",
+    "end": "败",
+    "hp": 0,
+    "sanity": 1,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 100,
+  "round": 8,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "打出 · 华服 · 黛西·沃克 · 手牌 #1",
+  "base": 2,
+  "search": 6,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-100-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-100-mistsearch.zip",
+    "end": "胜",
+    "hp": 1,
+    "sanity": 2,
+    "damage": 5
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 103,
+  "round": 9,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "打出 · 深渊典籍",
+  "base": 2,
+  "search": 6,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-103-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-103-mistsearch.zip",
+    "end": "败",
+    "hp": -1,
+    "sanity": 2,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 128,
+  "round": 10,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "移动 · 走廊",
+  "base": 6,
+  "search": 5,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-128-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-128-mistsearch.zip",
+    "end": "撤",
+    "hp": 2,
+    "sanity": 1,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 144,
+  "round": 11,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "获取1资源",
+  "base": 0,
+  "search": 5,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-144-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-144-mistsearch.zip",
+    "end": "败",
+    "hp": 3,
+    "sanity": 5,
+    "damage": 0
+   }
+  }
+ },
+ {
+  "seed": 653828294,
+  "seq": 152,
+  "round": 12,
+  "ref": "../新种子/留出一/v18/留出/v18/01002/653828294.zip",
+  "before": "获取1资源",
+  "base": 0,
+  "search": 5,
+  "replay": {
+   "base": {
+    "file": "同档/v18-653828294-152-mistbase.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   },
+   "search": {
+    "file": "同档/v18-653828294-152-mistsearch.zip",
+    "end": "败",
+    "hp": 4,
+    "sanity": 5,
+    "damage": 0
+   }
+  }
+ }
+]

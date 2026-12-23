@@ -1,0 +1,1020 @@
+{
+ "details": [
+  {
+   "seed": 647227008,
+   "seq": 45,
+   "round": 3,
+   "before": "打出 · 黛西的手提包",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-45-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "01008"
+   },
+   "search": {
+    "end": "胜",
+    "damage": 5,
+    "hp": 4,
+    "san": 5,
+    "round": 5,
+    "file": "同档/v18-647227008-45-stall6.zip",
+    "seen": 67,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 53,
+   "round": 4,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-53-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "胜",
+    "damage": 5,
+    "hp": 2,
+    "san": 4,
+    "round": 9,
+    "file": "同档/v18-647227008-53-stall5.zip",
+    "seen": 145,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 70,
+   "round": 5,
+   "before": "打出 · 华服",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-70-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "02272"
+   },
+   "search": {
+    "end": "胜",
+    "damage": 5,
+    "hp": 1,
+    "san": 4,
+    "round": 9,
+    "file": "同档/v18-647227008-70-stall5.zip",
+    "seen": 143,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 87,
+   "round": 6,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-87-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 3,
+    "hp": 0,
+    "san": 3,
+    "round": 7,
+    "file": "同档/v18-647227008-87-stall5.zip",
+    "seen": 102,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 94,
+   "round": 7,
+   "before": "抽牌",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-94-stall1.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "撤",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-94-stall5.zip",
+    "seen": 194,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 109,
+   "round": 8,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-109-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 5,
+    "san": 5,
+    "round": 15,
+    "file": "同档/v18-647227008-109-stall5.zip",
+    "seen": 224,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 117,
+   "round": 8,
+   "before": "抽牌",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-117-stall1.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 3,
+    "hp": -1,
+    "san": 1,
+    "round": 14,
+    "file": "同档/v18-647227008-117-stall4.zip",
+    "seen": 201,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 120,
+   "round": 9,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-120-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 2,
+    "round": 12,
+    "file": "同档/v18-647227008-120-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 121,
+   "round": 9,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-121-stall3.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": -1,
+    "san": 0,
+    "round": 12,
+    "file": "同档/v18-647227008-121-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 133,
+   "round": 10,
+   "before": "打出 · 华服",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-133-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "02272"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-133-stall8.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 134,
+   "round": 10,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-134-stall5.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-134-stall6.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": [
+    {
+     "end": "胜",
+     "damage": 6,
+     "hp": 4,
+     "san": 5,
+     "round": 13,
+     "file": "同档/v18-647227008-134-stall2.zip",
+     "seen": 177,
+     "same": false,
+     "code": "08083"
+    }
+   ]
+  },
+  {
+   "seed": 647227008,
+   "seq": 153,
+   "round": 11,
+   "before": "发动能力 · 医学教科书",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-153-stall5.zip",
+    "seen": null,
+    "same": true,
+    "code": "01035#1"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-153-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": [
+    {
+     "end": "败",
+     "damage": 0,
+     "hp": 2,
+     "san": 5,
+     "round": 14,
+     "file": "同档/v18-647227008-153-stall3.zip",
+     "seen": null,
+     "same": false,
+     "code": "01112#104Move"
+    },
+    {
+     "end": "败",
+     "damage": 0,
+     "hp": 2,
+     "san": 4,
+     "round": 14,
+     "file": "同档/v18-647227008-153-stall6.zip",
+     "seen": null,
+     "same": false,
+     "code": "01031#1"
+    }
+   ]
+  },
+  {
+   "seed": 647227008,
+   "seq": 157,
+   "round": 11,
+   "before": "发动能力 · 医学教科书",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-157-stall5.zip",
+    "seen": null,
+    "same": true,
+    "code": "01035#1"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-157-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": [
+    {
+     "end": "败",
+     "damage": 0,
+     "hp": 2,
+     "san": 3,
+     "round": 14,
+     "file": "同档/v18-647227008-157-stall3.zip",
+     "seen": null,
+     "same": false,
+     "code": "01112#104Move"
+    },
+    {
+     "end": "败",
+     "damage": 2,
+     "hp": -1,
+     "san": 0,
+     "round": 13,
+     "file": "同档/v18-647227008-157-stall6.zip",
+     "seen": 187,
+     "same": false,
+     "code": "01031#1"
+    }
+   ]
+  },
+  {
+   "seed": 647227008,
+   "seq": 161,
+   "round": 11,
+   "before": "发动能力 · 医学教科书",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-161-stall5.zip",
+    "seen": null,
+    "same": true,
+    "code": "01035#1"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-647227008-161-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 171,
+   "round": 12,
+   "before": "打出 · 深渊典籍",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-171-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "07159"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 5,
+    "san": 5,
+    "round": 14,
+    "file": "同档/v18-647227008-171-stall8.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 173,
+   "round": 12,
+   "before": "打出 · 医学生",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-173-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "08083"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 4,
+    "san": 5,
+    "round": 14,
+    "file": "同档/v18-647227008-173-stall6.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 647227008,
+   "seq": 178,
+   "round": 12,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 15,
+    "file": "同档/v18-647227008-178-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 5,
+    "san": 5,
+    "round": 14,
+    "file": "同档/v18-647227008-178-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 52,
+   "round": 4,
+   "before": "抽牌",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-52-stall1.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 5,
+    "round": 6,
+    "file": "同档/v18-755551284-52-stall5.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 61,
+   "round": 5,
+   "before": "抽牌",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-61-stall1.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 1,
+    "round": 7,
+    "file": "同档/v18-755551284-61-stall4.zip",
+    "seen": 83,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 62,
+   "round": 5,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-62-stall3.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "撤",
+    "damage": 0,
+    "hp": 2,
+    "san": 3,
+    "round": 7,
+    "file": "同档/v18-755551284-62-stall4.zip",
+    "seen": 83,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 73,
+   "round": 6,
+   "before": "抽牌",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-73-stall1.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 4,
+    "san": 5,
+    "round": 15,
+    "file": "同档/v18-755551284-73-stall6.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 83,
+   "round": 7,
+   "before": "打出 · 医学教科书 · 黛西·沃克 · 手牌 #1",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-83-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "01035"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 2,
+    "round": 12,
+    "file": "同档/v18-755551284-83-stall7.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 96,
+   "round": 8,
+   "before": "打出 · 华服",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-96-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "02272"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 1,
+    "round": 14,
+    "file": "同档/v18-755551284-96-stall6.zip",
+    "seen": 163,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 105,
+   "round": 9,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-105-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 1,
+    "round": 11,
+    "file": "同档/v18-755551284-105-stall5.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 120,
+   "round": 10,
+   "before": "打出 · 应急物品",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-120-stall3.zip",
+    "seen": null,
+    "same": true,
+    "code": "01088"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 0,
+    "round": 18,
+    "file": "同档/v18-755551284-120-stall6.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 131,
+   "round": 11,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-131-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 3,
+    "san": 1,
+    "round": 19,
+    "file": "同档/v18-755551284-131-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 143,
+   "round": 12,
+   "before": "获取1资源",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-143-stall0.zip",
+    "seen": null,
+    "same": true,
+    "code": "ComponentLabel"
+   },
+   "search": {
+    "end": "败",
+    "damage": 4,
+    "hp": -1,
+    "san": -1,
+    "round": 16,
+    "file": "同档/v18-755551284-143-stall4.zip",
+    "seen": 212,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 144,
+   "round": 12,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-144-stall3.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 4,
+    "san": 0,
+    "round": 16,
+    "file": "同档/v18-755551284-144-stall4.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 158,
+   "round": 13,
+   "before": "打出 · 深渊典籍",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-158-stall3.zip",
+    "seen": null,
+    "same": true,
+    "code": "07159"
+   },
+   "search": {
+    "end": "败",
+    "damage": 3,
+    "hp": -1,
+    "san": 0,
+    "round": 14,
+    "file": "同档/v18-755551284-158-stall7.zip",
+    "seen": 176,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 159,
+   "round": 13,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-159-stall4.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 1,
+    "san": 0,
+    "round": 18,
+    "file": "同档/v18-755551284-159-stall5.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 755551284,
+   "seq": 179,
+   "round": 14,
+   "before": "移动 · 走廊",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 4,
+    "round": 14,
+    "file": "同档/v18-755551284-179-stall4.zip",
+    "seen": null,
+    "same": true,
+    "code": "01112#104Move"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 2,
+    "san": 0,
+    "round": 17,
+    "file": "同档/v18-755551284-179-stall5.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 1805361530,
+   "seq": 57,
+   "round": 4,
+   "before": "打出 · 智慧古书",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 7,
+    "round": 6,
+    "file": "同档/v18-1805361530-57-stall2.zip",
+    "seen": null,
+    "same": true,
+    "code": "01031"
+   },
+   "search": {
+    "end": "撤",
+    "damage": 0,
+    "hp": 1,
+    "san": 2,
+    "round": 10,
+    "file": "同档/v18-1805361530-57-stall8.zip",
+    "seen": 157,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  },
+  {
+   "seed": 1805361530,
+   "seq": 58,
+   "round": 4,
+   "before": "打出 · 医学生",
+   "original": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 7,
+    "round": 6,
+    "file": "同档/v18-1805361530-58-stall4.zip",
+    "seen": null,
+    "same": true,
+    "code": "08083"
+   },
+   "search": {
+    "end": "败",
+    "damage": 0,
+    "hp": 0,
+    "san": 6,
+    "round": 4,
+    "file": "同档/v18-1805361530-58-stall7.zip",
+    "seen": null,
+    "same": false,
+    "code": "01114#103Investigate"
+   },
+   "others": []
+  }
+ ],
+ "mismatch": []
+}

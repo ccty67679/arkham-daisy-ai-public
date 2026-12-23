@@ -1,0 +1,2 @@
+# Preserve the byte-level hashes of the frozen training inputs and source files.
+* -text

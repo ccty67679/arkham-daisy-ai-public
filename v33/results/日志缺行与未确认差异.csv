@@ -1,0 +1,15 @@
+﻿批次,种子,基线,候选,共同状态前缀日志缺行步,未确认类型,原生前缀相同状态数,原生状态是否全程一致
+A/留出一,212435416,v32,v33,72,unverifiedActionLogGap,74,True
+A/留出一,845123864,v32,v33,82,unverifiedActionLogGap,84,True
+A/留出一,1892653921,v32,v33,140,unverifiedActionLogGap,142,True
+A/留出一,1309714999,v32,v33,140,unverifiedActionLogGap,142,True
+B/留出一,1846825970,v32,v33,87,unverifiedActionLogGap,89,True
+A/留出一,1892653921,v31,v33,140,unverifiedActionLogGap,142,True
+A/留出一,1309714999,v31,v33,140,unverifiedActionLogGap,142,True
+A/留出一,1892653921,off,v33,140,unverifiedActionLogGap,142,True
+A/留出一,1309714999,off,v33,140,unverifiedActionLogGap,142,True
+A/留出一,212435416,v31,v32,72,unverifiedActionLogGap,74,True
+A/留出一,845123864,v31,v32,82,unverifiedActionLogGap,84,True
+B/留出一,1846825970,v31,v32,87,unverifiedActionLogGap,89,True
+A/留出一,212435416,v32,off,72,unverifiedActionLogGap,74,True
+B/留出一,1846825970,v32,off,87,unverifiedActionLogGap,89,True

@@ -1,0 +1,264 @@
+{
+ "metrics": {
+  "留出一": {
+   "n": 48,
+   "base": {
+    "败": 18,
+    "撤": 23,
+    "胜": 7
+   },
+   "model": {
+    "败": 18,
+    "撤": 23,
+    "胜": 7
+   },
+   "effects": {
+    "败败": 18,
+    "撤撤": 23,
+    "胜胜": 7
+   },
+   "defeats": {
+    "v17": {
+     "notSeen": 12,
+     "damagedNotKilled": 5,
+     "seenUndamaged": 1
+    },
+    "v18": {
+     "notSeen": 12,
+     "damagedNotKilled": 5,
+     "seenUndamaged": 1
+    }
+   },
+   "gain": 0,
+   "lost": 0,
+   "lostEscape": 0,
+   "save": 0
+  },
+  "留出二": {
+   "n": 48,
+   "base": {
+    "败": 17,
+    "撤": 25,
+    "胜": 6
+   },
+   "model": {
+    "败": 17,
+    "撤": 25,
+    "胜": 6
+   },
+   "effects": {
+    "败败": 17,
+    "撤撤": 25,
+    "胜胜": 6
+   },
+   "defeats": {
+    "v17": {
+     "damagedNotKilled": 7,
+     "notSeen": 7,
+     "seenUndamaged": 3
+    },
+    "v18": {
+     "damagedNotKilled": 6,
+     "notSeen": 8,
+     "seenUndamaged": 3
+    }
+   },
+   "gain": 0,
+   "lost": 0,
+   "lostEscape": 0,
+   "save": 0
+  },
+  "合计": {
+   "n": 96,
+   "base": {
+    "败": 35,
+    "撤": 48,
+    "胜": 13
+   },
+   "model": {
+    "败": 35,
+    "撤": 48,
+    "胜": 13
+   },
+   "effects": {
+    "败败": 35,
+    "撤撤": 48,
+    "胜胜": 13
+   },
+   "defeats": {
+    "v17": {
+     "notSeen": 19,
+     "damagedNotKilled": 12,
+     "seenUndamaged": 4
+    },
+    "v18": {
+     "notSeen": 20,
+     "damagedNotKilled": 11,
+     "seenUndamaged": 4
+    }
+   },
+   "gain": 0,
+   "lost": 0,
+   "lostEscape": 0,
+   "save": 0
+  }
+ },
+ "action": {
+  "hall": {
+   "scored": 96,
+   "scores": 97,
+   "used": 1,
+   "submissions": 1,
+   "first": 1,
+   "end": {
+    "胜胜": 1
+   },
+   "single": {
+    "胜胜": 1
+   }
+  },
+  "life": {
+   "scored": 8,
+   "scores": 10,
+   "used": 0,
+   "submissions": 0,
+   "first": 0,
+   "end": {},
+   "single": {}
+  },
+  "bank": {
+   "scored": 0,
+   "scores": 0,
+   "used": 0,
+   "submissions": 0,
+   "first": 0,
+   "end": {},
+   "single": {}
+  },
+  "delay": {
+   "scored": 1,
+   "scores": 1,
+   "used": 1,
+   "submissions": 1,
+   "first": 1,
+   "end": {
+    "败败": 1
+   },
+   "single": {
+    "败败": 1
+   }
+  }
+ },
+ "changes": [
+  {
+   "seed": 1252146933,
+   "kind": "attic",
+   "changes": 1,
+   "first": 28,
+   "pair": "胜胜",
+   "solo": "胜胜",
+   "stable": true,
+   "reproduced": true
+  },
+  {
+   "seed": 647227008,
+   "kind": "investigate",
+   "changes": 1,
+   "first": 150,
+   "pair": "败败",
+   "solo": "败败",
+   "stable": true,
+   "reproduced": true
+  }
+ ],
+ "summary": {
+  "games": 96,
+  "decisions": 108,
+  "scored": 107,
+  "comparisons": 127,
+  "submitted": 2,
+  "changedGames": 2,
+  "byFamily": {
+   "hall": 97,
+   "life": 10,
+   "delay": 1
+  },
+  "changed": {
+   "attic": 1,
+   "investigate": 1
+  },
+  "gates": {
+   "retain": 95,
+   "hazard": 1,
+   "continue": 6,
+   "caution": 4,
+   "tempo": 1,
+   "progress": 1
+  },
+  "learned": 1,
+  "overrode": 0,
+  "unchanged": 94
+ },
+ "significance": {
+  "v16 → v17": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  },
+  "v16 → v18": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  },
+  "v17 → v18": {
+   "won": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "resigned": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   },
+   "defeated": {
+    "gain": 0,
+    "loss": 0,
+    "change": 0.0,
+    "exactTwoSided": null
+   }
+  }
+ }
+}

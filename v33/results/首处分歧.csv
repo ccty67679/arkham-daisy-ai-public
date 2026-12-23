@@ -1,0 +1,94 @@
+﻿批次,种子,基线,候选,结局变化,首处分歧类型,基线步,基线选项,候选步,候选选项,相同前缀状态数,同一原生局面已提交分歧
+A/留出一,871750848,v32,v33,撤退 → 获胜,bothCommittedChoicesDiffer,78,移动 · 客厅,78,攻击 · 食尸鬼祭司,79,是
+A/留出二,316298108,v32,v33,获胜 → 获胜,bothCommittedChoicesDiffer,75,攻击 · 皱缩术,75,攻击 · 食尸鬼祭司,76,是
+B/留出一,1305562747,v32,v33,获胜 → 获胜,bothCommittedChoicesDiffer,132,继续 · 跳过可选响应,132,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,133,是
+B/留出二,1025641851,v32,v33,获胜 → 获胜,bothCommittedChoicesDiffer,106,继续 · 跳过可选响应,106,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,107,是
+A/留出一,2008859124,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,82,投入 · 否决存在,82,投入 · 智慧古书,83,是
+A/留出一,485448439,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,120,投入 · 否决存在,120,开始检定,121,是
+A/留出一,871750848,v31,v33,撤退 → 获胜,bothCommittedChoicesDiffer,78,移动 · 客厅,78,攻击 · 食尸鬼祭司,79,是
+A/留出二,316298108,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,75,攻击 · 皱缩术,75,攻击 · 食尸鬼祭司,76,是
+A/留出二,1443608887,v31,v33,获胜 → 被击败,bothCommittedChoicesDiffer,112,投入 · 幽灵利刃,112,投入 · 深渊典籍,113,是
+A/留出二,275325441,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,92,投入 · 否决存在,92,投入 · 医学生,93,是
+B/留出一,1305562747,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,132,继续 · 跳过可选响应,132,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,133,是
+B/留出一,358377961,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,109,投入 · 否决存在,109,开始检定,110,是
+B/留出二,1025641851,v31,v33,获胜 → 获胜,bothCommittedChoicesDiffer,106,继续 · 跳过可选响应,106,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,107,是
+B/留出二,2021622872,v31,v33,获胜 → 被击败,bothCommittedChoicesDiffer,97,移动 · 客厅,97,攻击 · 食尸鬼祭司,98,是
+A/留出一,1992416971,off,v33,获胜 → 获胜,bothCommittedChoicesDiffer,93,移动 · 客厅,93,攻击 · 食尸鬼祭司,94,是
+A/留出一,485448439,off,v33,获胜 → 获胜,bothCommittedChoicesDiffer,110,移动 · 客厅,110,攻击 · 皱缩术,111,是
+A/留出一,871750848,off,v33,被击败 → 获胜,bothCommittedChoicesDiffer,78,攻击 · 皱缩术,78,攻击 · 食尸鬼祭司,79,是
+A/留出一,902514734,off,v33,撤退 → 撤退,bothCommittedChoicesDiffer,21,打出 · 黛西的手提包,21,调查 · 地窖,22,是
+A/留出一,845123864,off,v33,获胜 → 撤退,bothCommittedChoicesDiffer,74,攻击 · 食尸鬼祭司,74,移动 · 客厅,75,是
+A/留出一,1251448612,off,v33,撤退 → 获胜,bothCommittedChoicesDiffer,96,移动 · 客厅,96,攻击 · 食尸鬼祭司,97,是
+A/留出二,316298108,off,v33,被击败 → 获胜,bothCommittedChoicesDiffer,70,攻击 · 皱缩术,70,打出 · 幽灵利刃,71,是
+A/留出二,414456667,off,v33,获胜 → 获胜,bothCommittedChoicesDiffer,90,投入 · 深渊典籍,90,投入 · 医学教科书,91,是
+A/留出二,1310528623,off,v33,获胜 → 撤退,bothCommittedChoicesDiffer,91,攻击 · 皱缩术,91,移动 · 客厅,92,是
+A/留出二,1333110263,off,v33,撤退 → 撤退,bothCommittedChoicesDiffer,45,抽牌,45,调查 · 地窖,46,是
+A/留出二,784650630,off,v33,获胜 → 获胜,bothCommittedChoicesDiffer,34,打出 · 黛西的手提包,34,调查 · 地窖,35,是
+A/留出二,675291536,off,v33,撤退 → 撤退,bothCommittedChoicesDiffer,27,移动 · 地窖,27,移动 · 阁楼,28,是
+A/留出二,1382784716,off,v33,被击败 → 被击败,bothCommittedChoicesDiffer,37,获取1资源,37,调查 · 地窖,38,是
+A/留出二,530327286,off,v33,撤退 → 获胜,bothCommittedChoicesDiffer,102,移动 · 客厅,102,攻击 · 皱缩术,103,是
+B/留出一,697529870,off,v33,获胜 → 撤退,bothCommittedChoicesDiffer,94,攻击 · 食尸鬼祭司,94,移动 · 客厅,95,是
+B/留出一,979904936,off,v33,被击败 → 撤退,bothCommittedChoicesDiffer,68,打出 · 幽灵利刃 · 黛西·沃克 · 手牌 #1,68,移动 · 客厅,69,是
+B/留出一,965273307,off,v33,被击败 → 被击败,bothCommittedChoicesDiffer,109,投入 · 幽灵利刃,109,投入 · 守护结界,110,是
+B/留出二,1314128461,off,v33,获胜 → 撤退,bothCommittedChoicesDiffer,40,打出 · 黛西的手提包,40,调查 · 地窖,41,是
+B/留出二,1119857231,off,v33,获胜 → 撤退,bothCommittedChoicesDiffer,80,移动 · 客厅,80,攻击 · 食尸鬼祭司,81,是
+B/留出二,294584519,off,v33,获胜 → 被击败,bothCommittedChoicesDiffer,63,移动 · 客厅,63,打出 · 幽灵利刃,64,是
+B/留出二,1123580693,off,v33,撤退 → 撤退,bothCommittedChoicesDiffer,58,攻击 · 皱缩术,58,移动 · 客厅,59,是
+B/留出二,2021622872,off,v33,获胜 → 被击败,bothCommittedChoicesDiffer,97,移动 · 客厅,97,攻击 · 食尸鬼祭司,98,是
+A/留出一,2008859124,v31,v32,获胜 → 获胜,bothCommittedChoicesDiffer,82,投入 · 否决存在,82,投入 · 智慧古书,83,是
+A/留出一,485448439,v31,v32,获胜 → 获胜,bothCommittedChoicesDiffer,120,投入 · 否决存在,120,开始检定,121,是
+A/留出二,1443608887,v31,v32,获胜 → 被击败,bothCommittedChoicesDiffer,112,投入 · 幽灵利刃,112,投入 · 深渊典籍,113,是
+A/留出二,275325441,v31,v32,获胜 → 获胜,bothCommittedChoicesDiffer,92,投入 · 否决存在,92,投入 · 医学生,93,是
+B/留出一,358377961,v31,v32,获胜 → 获胜,bothCommittedChoicesDiffer,109,投入 · 否决存在,109,开始检定,110,是
+B/留出二,2021622872,v31,v32,获胜 → 被击败,bothCommittedChoicesDiffer,97,移动 · 客厅,97,攻击 · 食尸鬼祭司,98,是
+A/留出一,1992416971,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,93,攻击 · 食尸鬼祭司,93,移动 · 客厅,94,是
+A/留出一,485448439,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,110,攻击 · 皱缩术,110,移动 · 客厅,111,是
+A/留出一,871750848,v32,off,撤退 → 被击败,bothCommittedChoicesDiffer,78,移动 · 客厅,78,攻击 · 皱缩术,79,是
+A/留出一,902514734,v32,off,撤退 → 撤退,bothCommittedChoicesDiffer,21,调查 · 地窖,21,打出 · 黛西的手提包,22,是
+A/留出一,845123864,v32,off,撤退 → 获胜,bothCommittedChoicesDiffer,74,移动 · 客厅,74,攻击 · 食尸鬼祭司,75,是
+A/留出一,1251448612,v32,off,获胜 → 撤退,bothCommittedChoicesDiffer,96,攻击 · 食尸鬼祭司,96,移动 · 客厅,97,是
+A/留出二,316298108,v32,off,获胜 → 被击败,bothCommittedChoicesDiffer,70,打出 · 幽灵利刃,70,攻击 · 皱缩术,71,是
+A/留出二,414456667,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,90,投入 · 医学教科书,90,投入 · 深渊典籍,91,是
+A/留出二,1310528623,v32,off,撤退 → 获胜,bothCommittedChoicesDiffer,91,移动 · 客厅,91,攻击 · 皱缩术,92,是
+A/留出二,1333110263,v32,off,撤退 → 撤退,bothCommittedChoicesDiffer,45,调查 · 地窖,45,抽牌,46,是
+A/留出二,784650630,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,34,调查 · 地窖,34,打出 · 黛西的手提包,35,是
+A/留出二,675291536,v32,off,撤退 → 撤退,bothCommittedChoicesDiffer,27,移动 · 阁楼,27,移动 · 地窖,28,是
+A/留出二,1382784716,v32,off,被击败 → 被击败,bothCommittedChoicesDiffer,37,调查 · 地窖,37,获取1资源,38,是
+A/留出二,530327286,v32,off,获胜 → 撤退,bothCommittedChoicesDiffer,102,攻击 · 皱缩术,102,移动 · 客厅,103,是
+B/留出一,697529870,v32,off,撤退 → 获胜,bothCommittedChoicesDiffer,94,移动 · 客厅,94,攻击 · 食尸鬼祭司,95,是
+B/留出一,1305562747,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,132,继续 · 跳过可选响应,132,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,133,是
+B/留出一,979904936,v32,off,撤退 → 被击败,bothCommittedChoicesDiffer,68,移动 · 客厅,68,打出 · 幽灵利刃 · 黛西·沃克 · 手牌 #1,69,是
+B/留出一,965273307,v32,off,被击败 → 被击败,bothCommittedChoicesDiffer,109,投入 · 守护结界,109,投入 · 幽灵利刃,110,是
+B/留出二,1314128461,v32,off,撤退 → 获胜,bothCommittedChoicesDiffer,40,调查 · 地窖,40,打出 · 黛西的手提包,41,是
+B/留出二,1119857231,v32,off,撤退 → 获胜,bothCommittedChoicesDiffer,80,攻击 · 食尸鬼祭司,80,移动 · 客厅,81,是
+B/留出二,1025641851,v32,off,获胜 → 获胜,bothCommittedChoicesDiffer,106,继续 · 跳过可选响应,106,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,107,是
+B/留出二,294584519,v32,off,被击败 → 获胜,bothCommittedChoicesDiffer,63,打出 · 幽灵利刃,63,移动 · 客厅,64,是
+B/留出二,1123580693,v32,off,撤退 → 撤退,bothCommittedChoicesDiffer,58,移动 · 客厅,58,攻击 · 皱缩术,59,是
+B/留出二,2021622872,v32,off,被击败 → 获胜,bothCommittedChoicesDiffer,97,攻击 · 食尸鬼祭司,97,移动 · 客厅,98,是
+A/留出一,1992416971,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,93,攻击 · 食尸鬼祭司,93,移动 · 客厅,94,是
+A/留出一,2008859124,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,82,投入 · 否决存在,82,投入 · 智慧古书,83,是
+A/留出一,485448439,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,110,攻击 · 皱缩术,110,移动 · 客厅,111,是
+A/留出一,871750848,v31,off,撤退 → 被击败,bothCommittedChoicesDiffer,78,移动 · 客厅,78,攻击 · 皱缩术,79,是
+A/留出一,902514734,v31,off,撤退 → 撤退,bothCommittedChoicesDiffer,21,调查 · 地窖,21,打出 · 黛西的手提包,22,是
+A/留出一,845123864,v31,off,撤退 → 获胜,bothCommittedChoicesDiffer,74,移动 · 客厅,74,攻击 · 食尸鬼祭司,75,是
+A/留出一,1251448612,v31,off,获胜 → 撤退,bothCommittedChoicesDiffer,96,攻击 · 食尸鬼祭司,96,移动 · 客厅,97,是
+A/留出二,316298108,v31,off,获胜 → 被击败,bothCommittedChoicesDiffer,70,打出 · 幽灵利刃,70,攻击 · 皱缩术,71,是
+A/留出二,414456667,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,90,投入 · 医学教科书,90,投入 · 深渊典籍,91,是
+A/留出二,1310528623,v31,off,撤退 → 获胜,bothCommittedChoicesDiffer,91,移动 · 客厅,91,攻击 · 皱缩术,92,是
+A/留出二,1443608887,v31,off,获胜 → 被击败,bothCommittedChoicesDiffer,112,投入 · 幽灵利刃,112,投入 · 深渊典籍,113,是
+A/留出二,1333110263,v31,off,撤退 → 撤退,bothCommittedChoicesDiffer,45,调查 · 地窖,45,抽牌,46,是
+A/留出二,784650630,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,34,调查 · 地窖,34,打出 · 黛西的手提包,35,是
+A/留出二,675291536,v31,off,撤退 → 撤退,bothCommittedChoicesDiffer,27,移动 · 阁楼,27,移动 · 地窖,28,是
+A/留出二,1382784716,v31,off,被击败 → 被击败,bothCommittedChoicesDiffer,37,调查 · 地窖,37,获取1资源,38,是
+A/留出二,530327286,v31,off,获胜 → 撤退,bothCommittedChoicesDiffer,102,攻击 · 皱缩术,102,移动 · 客厅,103,是
+A/留出二,275325441,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,92,投入 · 否决存在,92,投入 · 医学生,93,是
+B/留出一,697529870,v31,off,撤退 → 获胜,bothCommittedChoicesDiffer,94,移动 · 客厅,94,攻击 · 食尸鬼祭司,95,是
+B/留出一,1305562747,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,132,继续 · 跳过可选响应,132,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,133,是
+B/留出一,979904936,v31,off,撤退 → 被击败,bothCommittedChoicesDiffer,68,移动 · 客厅,68,打出 · 幽灵利刃 · 黛西·沃克 · 手牌 #1,69,是
+B/留出一,965273307,v31,off,被击败 → 被击败,bothCommittedChoicesDiffer,109,投入 · 守护结界,109,投入 · 幽灵利刃,110,是
+B/留出一,358377961,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,109,投入 · 否决存在,109,开始检定,110,是
+B/留出二,1314128461,v31,off,撤退 → 获胜,bothCommittedChoicesDiffer,40,调查 · 地窖,40,打出 · 黛西的手提包,41,是
+B/留出二,1119857231,v31,off,撤退 → 获胜,bothCommittedChoicesDiffer,80,攻击 · 食尸鬼祭司,80,移动 · 客厅,81,是
+B/留出二,1025641851,v31,off,获胜 → 获胜,bothCommittedChoicesDiffer,106,继续 · 跳过可选响应,106,快速能力 · 死灵之书：花费1秘密：本次技能检定你的技能值…,107,是
+B/留出二,294584519,v31,off,被击败 → 获胜,bothCommittedChoicesDiffer,63,打出 · 幽灵利刃,63,移动 · 客厅,64,是
+B/留出二,1123580693,v31,off,撤退 → 撤退,bothCommittedChoicesDiffer,58,移动 · 客厅,58,攻击 · 皱缩术,59,是

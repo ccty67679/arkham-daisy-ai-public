@@ -1,0 +1,42 @@
+{
+ "old": {
+  "all": 102,
+  "condition": {
+   "hall": 96,
+   "cellar": 46,
+   "armed": 22,
+   "tempo": 15,
+   "attic": 50,
+   "life": 5,
+   "delay": 1,
+   "support": 5,
+   "ready": 2,
+   "student": 1
+  },
+  "changed": {
+   "progress": 1,
+   "tempo": 5,
+   "escape": 1,
+   "icons": 2,
+   "soak": 1
+  }
+ },
+ "fresh": {
+  "all": 108,
+  "condition": {
+   "hall": 97,
+   "attic": 37,
+   "cellar": 59,
+   "armed": 25,
+   "tempo": 10,
+   "life": 10,
+   "oldBook": 1,
+   "support": 1,
+   "delay": 1
+  },
+  "changed": {
+   "tempo": 1,
+   "progress": 1
+  }
+ }
+}
